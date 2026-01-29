@@ -1,8 +1,8 @@
 class Browseflow < Formula
   desc "AI-powered browser automation via MCP"
   homepage "https://meanmail.dev/browseflow"
-  url "https://registry.npmjs.org/@meanmail-dev/browseflow/-/browseflow-1.0.4.tgz"
-  sha256 "785effe1f2fbf19e3d64c61e190ad76b1bd87125be69bfee4e47d3bba1733bbc"
+  url "https://registry.npmjs.org/@meanmail-dev/browseflow/-/browseflow-1.0.5.tgz"
+  sha256 "613f0ee5fb588e502416808b7d0577003bcb2085dd10fd6a0c47d1d331f268ac"
   license :cannot_represent
 
   depends_on "node"
