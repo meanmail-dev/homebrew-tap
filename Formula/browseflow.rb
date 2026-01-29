@@ -12,7 +12,8 @@ class Browseflow < Formula
     bin.install_symlink Dir["#{libexec}/bin/*"]
 
     # Install extension to share directory
-    (share/"browseflow/extension").install Dir["libexec/lib/node_modules/@meanmail-dev/browseflow/extension/*"]
+    extension_src = libexec/"lib/node_modules/@meanmail-dev/browseflow/extension"
+    (share/"browseflow/extension").install Dir["#{extension_src}/*"]
   end
 
   def post_install
