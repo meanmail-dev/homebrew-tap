@@ -5,6 +5,8 @@ class Browseflow < Formula
   sha256 "613f0ee5fb588e502416808b7d0577003bcb2085dd10fd6a0c47d1d331f268ac"
   license :cannot_represent
 
+  disable! date: "2026-11-15", because: :discontinued
+
   depends_on "node"
 
   def install
